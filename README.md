@@ -38,4 +38,4 @@ Sobre a realização do trabalho, cada exercício contém seu código resposta, 
 ![Ac 327A](./exercicio_4/327A.png)
 
 ## Vídeo de apresentação do Trabalho
-[Vídeo]()
+[Vídeo](https://www.youtube.com/watch?v=HEEbqG9H0L8)
